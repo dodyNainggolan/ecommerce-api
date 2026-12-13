@@ -5,6 +5,7 @@ env/
 
 # Python
 __pycache__/
+.pytest_cache/
 *.py[cod]
 
 # Environment Variables
@@ -19,3 +20,6 @@ __pycache__/
 
 # Logs
 *.log
+
+# Database
+ecommerce.db

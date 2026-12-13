@@ -4,9 +4,6 @@ from app.core.config import settings
 from app.db.session import Base, engine
 from app.routers import health, auth, products
 
-# Sementara tetap aktif sampai migrasi Alembic dipasang di tahap berikutnya
-Base.metadata.create_all(bind=engine)
-
 app = FastAPI(title=settings.PROJECT_NAME)
 
 app.add_middleware(
