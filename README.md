@@ -20,6 +20,8 @@ A robust, production-ready RESTful API for managing e-commerce product inventori
 ![Swagger UI API Specs](docs/swagger-screenshot1.png)
 ![Swagger UI API Specs](docs/swagger-screenshot2.png)
 
+link swagger: [https://ecommerce-api-nine-sooty.vercel.app/docs](https://ecommerce-api-nine-sooty.vercel.app/docs)
+
 ## Installation & Setup
 
 1. **Clone the repository:**
