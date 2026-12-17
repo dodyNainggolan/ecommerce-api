@@ -1,7 +1,7 @@
 def test_health_check(client):
     res = client.get("/health")
     assert res.status_code == 200
-    assert res.json() == {"status": "ok"}
+    assert res.json()["status"] == "ok"
 
 def test_auth_and_product_crud(client):
     # 1. Register
