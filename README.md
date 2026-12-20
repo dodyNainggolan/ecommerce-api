@@ -26,6 +26,6 @@ link swagger: [https://ecommerce-api-nine-sooty.vercel.app/docs](https://ecommer
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/dodyngln/ecommerce-api.git](https://github.com/dodyngln/ecommerce-inventory-api.git)
+   git clone "https://github.com/dodyNainggolan/ecommerce-api.git"
    cd ecommerce-inventory-api
    ```
