@@ -11,12 +11,12 @@ Production-ready RESTful API for managing e-commerce product inventories and use
 
 ## Key Features
 
-- **User Authentication (JWT):** Secure registration (with duplicate email validation), password hashing via bcrypt, and OAuth2 Bearer token login.
-- **Secured Product Inventory CRUD:** Create, read, update, and delete products (`sku`, `name`, `price`, `stock`) protected by JWT authentication.
-- **Layered Architecture:** Clean separation of concerns across `routers/`, `services/`, `models/`, `schemas/`, `core/`, and `db/`.
+- **User Authentication (JWT):** Secure registration (with duplicate email validation), password hashing via bcrypt, and OAuth2 Bearer token login
+- **Secured Product Inventory CRUD:** Create, read, update, and delete products (`sku`, `name`, `price`, `stock`) protected by JWT authentication
+- **Layered Architecture:** Clean separation of concerns across `routers/`, `services/`, `models/`, `schemas/`, `core/`, and `db/`
 - **Database Migrations & Automated Testing:** Schema versioning managed with **Alembic** and API tests powered by **Pytest**.
-- **Interactive Documentation & Dark Mode:** Custom Swagger UI (`/docs`) with a Dark/Light mode toggle saved in `localStorage`.
-- **Serverless Deployment & Health Check:** Deployed on **Vercel** with a lightweight `GET /health` endpoint (`SELECT 1`) kept warm via Cron-job.org.
+- **Interactive Documentation & Dark Mode:** Custom Swagger UI (`/docs`) with a Dark/Light mode toggle saved in `localStorage`
+- **Serverless Deployment & Health Check:** Deployed on **Vercel** with a lightweight `GET /health` endpoint (`SELECT 1`) kept warm via Cron-job.org
 
 ---
 
