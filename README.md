@@ -1,28 +1,48 @@
-# E-Commerce Inventory API
+# E-Commerce REST API
 
-A robust, production-ready RESTful API for managing e-commerce product inventories, built with FastAPI. This project implements secure Token-Based Authentication (JWT) to protect sensitive data operations.
+Production-ready RESTful API for managing e-commerce product inventories and user authentication, built with **FastAPI**, **PostgreSQL (Neon)**, and **SQLAlchemy** using a clean layered architecture.
 
-## Tech Stack
+🚀 **Live Mini-Store Demo:** [dodynainggolan.pages.dev/ecommerce-demo.html](https://dodynainggolan.pages.dev/ecommerce-demo.html)  
+📚 **Live Swagger Docs:** [ecommerce-api-nine-sooty.vercel.app/docs](https://ecommerce-api-nine-sooty.vercel.app/docs)  
+💚 **Health Check:** [ecommerce-api-nine-sooty.vercel.app/health](https://ecommerce-api-nine-sooty.vercel.app/health)  
+🌐 **Portfolio Hub:** [dodynainggolan.pages.dev](https://dodynainggolan.pages.dev)
 
-- **Framework:** FastAPI (Python)
-- **Database ORM:** SQLAlchemy
-- **Database:** PostgreSQL (Production ready)
-- **Authentication:** OAuth2 Password Bearer with JWT (PyJWT)
+---
 
-## Features
+## Key Features
 
-- User Registration & Authentication (Password Hashing via bcrypt)
-- Secured CRUD Operations for Product Inventory
-- Automatic Interactive API Documentation (OpenAPI/Swagger)
+- **User Authentication (JWT):** Secure registration (with duplicate email validation), password hashing via bcrypt, and OAuth2 Bearer token login.
+- **Secured Product Inventory CRUD:** Create, read, update, and delete products (`sku`, `name`, `price`, `stock`) protected by JWT authentication.
+- **Layered Architecture:** Clean separation of concerns across `routers/`, `services/`, `models/`, `schemas/`, `core/`, and `db/`.
+- **Database Migrations & Automated Testing:** Schema versioning managed with **Alembic** and API tests powered by **Pytest**.
+- **Interactive Documentation & Dark Mode:** Custom Swagger UI (`/docs`) with a Dark/Light mode toggle saved in `localStorage`.
+- **Serverless Deployment & Health Check:** Deployed on **Vercel** with a lightweight `GET /health` endpoint (`SELECT 1`) kept warm via Cron-job.org.
+
+---
+
+## Main Endpoints
+
+| Method   | Endpoint                 |  Auth  | Description                                               |
+| :------- | :----------------------- | :----: | :-------------------------------------------------------- |
+| `POST`   | `/register`              | Public | Register a new user account (`email`, `password`)         |
+| `POST`   | `/login`                 | Public | Authenticate via OAuth2 form and receive JWT access token |
+| `GET`    | `/products`              |  JWT   | Retrieve all products                                     |
+| `POST`   | `/products`              |  JWT   | Create a new product (`sku`, `name`, `price`, `stock`)    |
+| `GET`    | `/products/{product_id}` |  JWT   | Retrieve a single product by ID                           |
+| `PUT`    | `/products/{product_id}` |  JWT   | Update an existing product                                |
+| `DELETE` | `/products/{product_id}` |  JWT   | Delete a product                                          |
+| `GET`    | `/health`                | Public | Check API and database connectivity                       |
+
+---
 
 ## Preview Documentation
 
-![Swagger UI API Specs](docs/swagger-screenshot1.png)
-![Swagger UI API Specs](docs/swagger-screenshot2.png)
+![Swagger UI API Specs 1](docs/swagger-screenshot1.png)
+![Swagger UI API Specs 2](docs/swagger-screenshot2.png)
 
-link swagger: [https://ecommerce-api-nine-sooty.vercel.app/docs](https://ecommerce-api-nine-sooty.vercel.app/docs)
+---
 
-## Installation & Setup
+## Project Structure
 
 1. **Clone the repository:**
    ```bash

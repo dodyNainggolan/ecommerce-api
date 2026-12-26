@@ -1,3 +1,5 @@
+assets/
+
 # Virtual Environment
 venv/
 .venv/
