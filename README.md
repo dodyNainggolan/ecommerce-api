@@ -44,21 +44,8 @@ Production-ready RESTful API for managing e-commerce product inventories and use
 
 ## Project Structure
 
-```text
-.
-├── alembic/                 # Database migration scripts
-├── app/
-│   ├── core/                # Config, security (JWT/bcrypt), and dependencies
-│   ├── db/                  # SQLAlchemy database session setup
-│   ├── models/              # ORM database models
-│   ├── routers/             # API route handlers (auth, products, health)
-│   ├── schemas/             # Pydantic request/response schemas
-│   ├── services/            # Business logic layer
-│   └── main.py              # FastAPI app initialization & Swagger theme
-├── docs/                    # Documentation screenshots
-├── tests/                   # Automated API tests (Pytest)
-├── alembic.ini
-├── Dockerfile
-├── requirements.txt
-└── vercel.json
-```
+1. **Clone the repository:**
+   ```bash
+   git clone "https://github.com/dodyNainggolan/ecommerce-api.git"
+   cd ecommerce-inventory-api
+   ```
