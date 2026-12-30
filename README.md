@@ -62,3 +62,7 @@ Production-ready RESTful API for managing e-commerce product inventories and use
 ├── requirements.txt
 └── vercel.json
 ```
+
+## Future Improvements
+
+- Soft delete & account retention policy (`is_active`, `deleted_at`, and scheduled cleanup via cron job).
